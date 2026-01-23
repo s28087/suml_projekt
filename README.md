@@ -8,7 +8,6 @@ na podstawie podstawowych parametrów stylu życia. Aplikacja wykorzystuje wytre
 - Wprowadzenie wartości:
   - liczba godzin snu
   - czas pracy dziennie
-  - czas przed ekranem
   - poziom aktywności fizycznej (skala 0–3)
   - subiektywna ocena szczęścia (1–10)
   - poziom kontaktów społecznych (1–10)
