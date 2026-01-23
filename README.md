@@ -12,7 +12,7 @@ na podstawie podstawowych parametrów stylu życia. Aplikacja wykorzystuje wytre
   - poziom aktywności fizycznej (skala 0–3)
   - subiektywna ocena szczęścia (1–10)
   - poziom kontaktów społecznych (1–10)
-- Predykcja poziomu stresu: **Low / Moderate / High**
+- Predykcja poziomu stresu: Low / Moderate / High
 - Wyświetlanie wpływu poszczególnych cech (feature importance)
 
 ## Wymagania
@@ -37,9 +37,8 @@ Projekt podzielony jest na trzy główne części:
 
 ## Uruchomienie u klienta
 Użytkownik końcowy potrzebuje jedynie:
-1.  Pythona
-2. dostępu do przeglądarki internetowej
-3. Nie jest wymagana ingerencja administratora systemu.
+1. Pythona
+2. Dostępu do przeglądarki internetowej
 
 ## Opis modelu
 Finalnym modelem jest Random Forest Classifier.
